@@ -119,4 +119,4 @@ Performance Levels:
 
 ## ✨ Author
 
-**Kritika Singh **
+Kritika Singh
