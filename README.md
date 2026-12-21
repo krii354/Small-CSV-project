@@ -119,5 +119,4 @@ Performance Levels:
 
 ## ✨ Author
 
-**Adarsh Lakhanpal**  
-CSE – Artificial Intelligence & Machine Learning
+**Kritika Singh **
